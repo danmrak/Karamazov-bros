@@ -42,7 +42,7 @@ const Footer = () => {
               <li><Link to="#" className="hover:text-orange-600 transition-colors">Our Story</Link></li>
               <li><Link to="#" className="hover:text-orange-600 transition-colors">Shipping & Returns</Link></li>
               <li><Link to="#" className="hover:text-orange-600 transition-colors">Warranty</Link></li>
-              <li><Link to="#" className="hover:text-orange-600 transition-colors">Contact</Link></li>
+              <li><a href="mailto:erufu.no.koe@gmail.com" className="hover:text-orange-600 transition-colors">Contact</a></li>
             </ul>
           </div>
 
