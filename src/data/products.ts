@@ -8,7 +8,15 @@ export const products: Product[] = [
     price: 700.00,
     category: 'Basses',
     image: 'https://cdn.dyad.sh/pearl1.jpg',
-    description: 'A rare and exquisite vintage Pearl Jazz Bass. Features a beautiful natural ash body, maple neck with block inlays, and that classic punchy jazz tone that defined an era.',
+    images: [
+      'https://cdn.dyad.sh/pearl1.jpg',
+      'https://cdn.dyad.sh/pearl2.jpg',
+      'https://cdn.dyad.sh/pearl3.jpg',
+      'https://cdn.dyad.sh/pearl4.jpg',
+      'https://cdn.dyad.sh/pearl5.jpg',
+      'https://cdn.dyad.sh/pearl6.jpg'
+    ],
+    description: 'A rare and exquisite vintage Pearl Jazz Bass. Features a beautiful natural ash body, maple neck with block inlays, and that classic punchy jazz tone that defined an era. This instrument has been meticulously maintained and offers professional-grade playability.',
     rating: 4.9,
     isNew: true
   },
