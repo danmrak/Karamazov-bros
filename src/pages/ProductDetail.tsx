@@ -7,9 +7,11 @@ import { Button } from '../components/ui/button';
 import { Badge } from '../components/ui/badge';
 import { Star, ShoppingCart, ArrowLeft, ShieldCheck, Truck, Zap } from 'lucide-react';
 import { Separator } from '../components/ui/separator';
+import { useCart } from '../context/CartContext';
 
 const ProductDetail = () => {
   const { id } = useParams();
+  const { addToCart } = useCart();
   const product = products.find(p => p.id === id);
   const [mainImage, setMainImage] = useState(product?.image || '');
 
@@ -88,7 +90,10 @@ const ProductDetail = () => {
             </div>
 
             <div className="space-y-6 mb-12">
-              <Button className="w-full bg-slate-900 hover:bg-orange-600 text-white py-8 text-lg rounded-none uppercase tracking-widest font-bold transition-all">
+              <Button 
+                onClick={() => addToCart(product)}
+                className="w-full bg-slate-900 hover:bg-orange-600 text-white py-8 text-lg rounded-none uppercase tracking-widest font-bold transition-all"
+              >
                 <ShoppingCart className="mr-2 h-5 w-5" /> Add to Cart
               </Button>
               <div className="grid grid-cols-3 gap-4">

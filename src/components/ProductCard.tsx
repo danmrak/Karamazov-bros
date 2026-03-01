@@ -4,12 +4,15 @@ import { Button } from './ui/button';
 import { Badge } from './ui/badge';
 import { Star, ShoppingCart } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { useCart } from '../context/CartContext';
 
 interface ProductCardProps {
   product: Product;
 }
 
 const ProductCard = ({ product }: ProductCardProps) => {
+  const { addToCart } = useCart();
+  
   const formattedPrice = new Intl.NumberFormat('de-DE', {
     style: 'currency',
     currency: 'EUR',
@@ -46,7 +49,10 @@ const ProductCard = ({ product }: ProductCardProps) => {
         </p>
       </CardContent>
       <CardFooter className="p-4 pt-0">
-        <Button className="w-full bg-slate-900 hover:bg-orange-600 text-white transition-colors rounded-lg py-6">
+        <Button 
+          onClick={() => addToCart(product)}
+          className="w-full bg-slate-900 hover:bg-orange-600 text-white transition-colors rounded-lg py-6"
+        >
           <ShoppingCart className="mr-2 h-4 w-4" /> Add to Cart
         </Button>
       </CardFooter>
