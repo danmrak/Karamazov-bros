@@ -22,12 +22,19 @@ export const products: Product[] = [
   },
   {
     id: '2',
-    name: 'Les Paul Standard 60s',
-    brand: 'Gibson',
-    price: 2799.00,
+    name: 'Squier Stratocaster MiK',
+    brand: 'Squier',
+    price: 499.00,
     category: 'Guitars',
-    image: 'https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?auto=format&fit=crop&q=80&w=800',
-    description: 'The Les Paul Standard 60s has a solid mahogany body with a AA figured maple top, and a slim taper 60s-style mahogany neck with a rosewood fingerboard.',
+    image: '/products/sq1.jpg',
+    images: [
+      '/products/sq1.jpg',
+      '/products/sq2.jpg',
+      '/products/sq3.jpg',
+      '/products/sq4.jpg',
+      '/products/sq5.jpg'
+    ],
+    description: 'A stunning Made in Korea (MiK) Squier Stratocaster. Known for their exceptional build quality and vintage feel, these instruments offer a classic tone and smooth playability that rivals much more expensive models.',
     rating: 4.8
   },
   {
