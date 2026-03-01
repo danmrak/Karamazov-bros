@@ -10,6 +10,11 @@ interface ProductCardProps {
 }
 
 const ProductCard = ({ product }: ProductCardProps) => {
+  const formattedPrice = new Intl.NumberFormat('de-DE', {
+    style: 'currency',
+    currency: 'EUR',
+  }).format(product.price);
+
   return (
     <Card className="group overflow-hidden border-none bg-card transition-all hover:shadow-xl">
       <Link to={`/product/${product.id}`} className="block relative aspect-square overflow-hidden">
@@ -37,7 +42,7 @@ const ProductCard = ({ product }: ProductCardProps) => {
           </h3>
         </Link>
         <p className="text-2xl font-black text-foreground">
-          ${product.price.toLocaleString()}
+          {formattedPrice}
         </p>
       </CardContent>
       <CardFooter className="p-4 pt-0">
