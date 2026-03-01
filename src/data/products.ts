@@ -3,12 +3,12 @@ import { Product } from '../types/product';
 export const products: Product[] = [
   {
     id: '1',
-    name: 'Stratocaster Professional II',
-    brand: 'Fender',
-    price: 1699.99,
-    category: 'Guitars',
-    image: 'https://images.unsplash.com/photo-1550291652-6ea9114a47b1?auto=format&fit=crop&q=80&w=800',
-    description: 'The American Professional II Stratocaster draws from more than sixty years of innovation, inspiration and evolution to meet the demands of today’s player.',
+    name: 'Pearl Jazz Bass',
+    brand: 'Pearl',
+    price: 700.00,
+    category: 'Basses',
+    image: 'https://cdn.dyad.sh/pearl1.jpg',
+    description: 'A rare and exquisite vintage Pearl Jazz Bass. Features a beautiful natural ash body, maple neck with block inlays, and that classic punchy jazz tone that defined an era.',
     rating: 4.9,
     isNew: true
   },
