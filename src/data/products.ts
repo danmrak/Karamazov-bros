@@ -24,7 +24,7 @@ export const products: Product[] = [
     id: '2',
     name: 'Squier Stratocaster MiK',
     brand: 'Squier',
-    price: 499.00,
+    price: 699.00,
     category: 'Guitars',
     image: '/products/sq1.jpg',
     images: [
