@@ -65,26 +65,6 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Brand Story / Quote */}
-      <section className="py-32 bg-slate-900 text-white relative overflow-hidden">
-        <div className="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[20rem] font-black uppercase tracking-tighter leading-none select-none">
-            BROS
-          </div>
-        </div>
-        <div className="container relative px-4 md:px-8 text-center max-w-4xl mx-auto">
-          <span className="text-orange-600 font-bold uppercase tracking-[0.3em] text-xs mb-8 block">Our Philosophy</span>
-          <h2 className="text-3xl md:text-5xl font-light italic leading-tight mb-12">
-            "We don't just sell instruments; we provide the keys to your creative soul. Every piece in our vault is chosen for its ability to inspire."
-          </h2>
-          <div className="flex items-center justify-center gap-4">
-            <div className="h-px w-12 bg-slate-700" />
-            <span className="uppercase tracking-widest text-xs font-bold">The Karamazov Brothers</span>
-            <div className="h-px w-12 bg-slate-700" />
-          </div>
-        </div>
-      </section>
-
       {/* Category Grid */}
       <section className="py-32">
         <div className="container px-4 md:px-8">
@@ -107,6 +87,20 @@ const Index = () => {
             <div className="grid grid-rows-2 gap-8">
               <div className="relative group overflow-hidden">
                 <img 
+                  src="https://cdn.dyad.sh/pearl1.jpg" 
+                  alt="Basses" 
+                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0"
+                />
+                <div className="absolute inset-0 bg-slate-900/40 group-hover:bg-slate-900/20 transition-colors duration-500" />
+                <div className="absolute inset-0 flex flex-col items-center justify-center text-white p-8 text-center">
+                  <h3 className="text-3xl font-black uppercase tracking-tighter mb-4">Low End Theory</h3>
+                  <Button asChild size="sm" className="bg-white text-slate-900 hover:bg-orange-600 hover:text-white rounded-none uppercase tracking-widest font-bold px-6">
+                    <Link to="/products?category=Basses">Shop Basses</Link>
+                  </Button>
+                </div>
+              </div>
+              <div className="relative group overflow-hidden">
+                <img 
                   src="https://images.unsplash.com/photo-1558098329-a11cff621064?auto=format&fit=crop&q=80&w=1200" 
                   alt="Amps" 
                   className="absolute inset-0 h-full w-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0"
@@ -116,20 +110,6 @@ const Index = () => {
                   <h3 className="text-3xl font-black uppercase tracking-tighter mb-4">Amplification</h3>
                   <Button asChild size="sm" className="bg-white text-slate-900 hover:bg-orange-600 hover:text-white rounded-none uppercase tracking-widest font-bold px-6">
                     <Link to="/products?category=Amps">Shop Amps</Link>
-                  </Button>
-                </div>
-              </div>
-              <div className="relative group overflow-hidden">
-                <img 
-                  src="https://images.unsplash.com/photo-1593697821252-0c9137d9fc45?auto=format&fit=crop&q=80&w=1200" 
-                  alt="Pedals" 
-                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale group-hover:grayscale-0"
-                />
-                <div className="absolute inset-0 bg-slate-900/40 group-hover:bg-slate-900/20 transition-colors duration-500" />
-                <div className="absolute inset-0 flex flex-col items-center justify-center text-white p-8 text-center">
-                  <h3 className="text-3xl font-black uppercase tracking-tighter mb-4">Sonic Sculpting</h3>
-                  <Button asChild size="sm" className="bg-white text-slate-900 hover:bg-orange-600 hover:text-white rounded-none uppercase tracking-widest font-bold px-6">
-                    <Link to="/products?category=Pedals">View Pedals</Link>
                   </Button>
                 </div>
               </div>

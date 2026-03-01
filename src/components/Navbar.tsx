@@ -18,6 +18,7 @@ const Navbar = () => {
           <Link to="/" className="transition-colors hover:text-orange-600">Home</Link>
           <Link to="/products" className="transition-colors hover:text-orange-600">Collections</Link>
           <Link to="/products?category=Guitars" className="transition-colors hover:text-orange-600">Guitars</Link>
+          <Link to="/products?category=Basses" className="transition-colors hover:text-orange-600">Basses</Link>
           <Link to="/products?category=Amps" className="transition-colors hover:text-orange-600">Amps</Link>
         </div>
 
