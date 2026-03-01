@@ -47,9 +47,9 @@ const Navbar = () => {
           
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <button className="transition-colors hover:text-orange-600 outline-none">
+              <Button variant="ghost" size="icon" className="transition-colors hover:text-orange-600 h-8 w-8">
                 <MoreHorizontal className="h-5 w-5" />
-              </button>
+              </Button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="w-64 rounded-none border-slate-200">
               <DropdownMenuLabel className="uppercase tracking-widest text-[10px] font-black text-slate-400">Contact Us</DropdownMenuLabel>
