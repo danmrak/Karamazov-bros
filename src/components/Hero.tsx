@@ -13,7 +13,7 @@ const Hero = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="max-w-2xl">
             <div className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-bold uppercase tracking-widest text-slate-600 mb-6">
-              Est. 1984 • Premium Gear Purveyors
+              Est. 1987 • Premium Gear Purveyors
             </div>
             <h1 className="text-5xl font-black tracking-tight text-slate-900 sm:text-7xl lg:text-8xl leading-[0.9]">
               THE <span className="text-orange-600">BROTHERS</span> VAULT.

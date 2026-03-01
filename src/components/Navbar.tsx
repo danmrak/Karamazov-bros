@@ -1,4 +1,4 @@
-import { ShoppingCart, Search, Menu, Guitar, Trash2, Plus, Minus } from 'lucide-react';
+import { ShoppingCart, Search, Menu, Guitar, Trash2, Plus, Minus, MoreHorizontal, Mail, Phone } from 'lucide-react';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Link } from 'react-router-dom';
@@ -11,7 +11,14 @@ import {
   SheetTrigger,
   SheetFooter,
 } from "./ui/sheet";
-import { Separator } from './ui/separator';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuLabel,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "./ui/dropdown-menu";
 
 const Navbar = () => {
   const { cart, totalItems, totalPrice, updateQuantity, removeFromCart } = useCart();
@@ -37,6 +44,30 @@ const Navbar = () => {
           <Link to="/products?category=Guitars" className="transition-colors hover:text-orange-600">Guitars</Link>
           <Link to="/products?category=Basses" className="transition-colors hover:text-orange-600">Basses</Link>
           <Link to="/products?category=Amps" className="transition-colors hover:text-orange-600">Amps</Link>
+          
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <button className="transition-colors hover:text-orange-600 outline-none">
+                <MoreHorizontal className="h-5 w-5" />
+              </button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end" className="w-64 rounded-none border-slate-200">
+              <DropdownMenuLabel className="uppercase tracking-widest text-[10px] font-black text-slate-400">Contact Us</DropdownMenuLabel>
+              <DropdownMenuSeparator />
+              <DropdownMenuItem className="flex flex-col items-start gap-1 py-3 cursor-default focus:bg-slate-50">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-tighter">
+                  <Mail className="h-3 w-3 text-orange-600" /> Email
+                </div>
+                <span className="text-sm font-medium text-slate-600">erufu.no.koe@gmail.com</span>
+              </DropdownMenuItem>
+              <DropdownMenuItem className="flex flex-col items-start gap-1 py-3 cursor-default focus:bg-slate-50">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-tighter">
+                  <Phone className="h-3 w-3 text-orange-600" /> Phone
+                </div>
+                <span className="text-sm font-medium text-slate-600">+385 99 853 5918</span>
+              </DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
         </div>
 
         <div className="flex items-center gap-4">
